@@ -77,6 +77,7 @@ Connect GitHub to Codex or set up Git and GitHub CLI (`gh auth login`). Confirm 
 
 | Request | Result |
 | :--- | :--- |
+| `$github-manager Format this skill’s GitHub page without changing the code.` | Text-only Russian and English READMEs covering practical benefits, examples, installation and FAQ |
 | `$github-manager Update only README and description, leave code alone` | Documentation changes without a code sync |
 | `$github-manager Check whether my last push arrived after disconnecting` | Local versus remote commit SHA |
 
@@ -100,6 +101,8 @@ No. Finding a duplicate is separate from authorizing deletion.
 
 <details>
 <summary><strong>Change history</strong></summary>
+
+2026.12.13 · Added a shared text-only template for new skill pages and full rewrites. Targeted edits stay scoped to the requested change.
 
 2026.12.13 · First publication of this Codex package. Prepared by NGerasimoB.
 
