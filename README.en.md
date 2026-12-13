@@ -77,6 +77,7 @@ Connect GitHub to Codex or set up Git and GitHub CLI (`gh auth login`). Confirm 
 
 | Request | Result |
 | :--- | :--- |
+| `$github-manager Publish the new skill in a public repository and check my profile catalog` | After verification, the skill appears once in each language of the existing catalog |
 | `$github-manager Format this skill’s GitHub page without changing the code.` | Text-only Russian and English READMEs covering practical benefits, examples, installation and FAQ |
 | `$github-manager Update only README and description, leave code alone` | Documentation changes without a code sync |
 | `$github-manager Check whether my last push arrived after disconnecting` | Local versus remote commit SHA |
@@ -84,6 +85,13 @@ Connect GitHub to Codex or set up Git and GitHub CLI (`gh auth login`). Confirm 
 <a name="faq"></a>
 
 ## FAQ
+
+<details>
+<summary><strong>When does the skill catalog update?</strong></summary>
+
+When GitHub Manager publishes a new public skill, it checks the owner's existing profile catalog in both languages and adds missing entries. Private projects stay out of the catalog. No background service is required.
+
+</details>
 
 <details>
 <summary><strong>Does a private repository 404 mean it is missing?</strong></summary>
@@ -101,6 +109,8 @@ No. Finding a duplicate is separate from authorizing deletion.
 
 <details>
 <summary><strong>Change history</strong></summary>
+
+2026.12.13 · Added profile catalog checks after publication and conventions for versions, releases and licenses.
 
 2026.12.13 · Added a shared text-only template for new skill pages and full rewrites. Targeted edits stay scoped to the requested change.
 
